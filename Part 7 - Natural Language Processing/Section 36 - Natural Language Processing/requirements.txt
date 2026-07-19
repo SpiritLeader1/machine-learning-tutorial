@@ -1,0 +1,8 @@
+pandas
+matplotlib
+numpy
+statsmodels
+scikit-learn
+ipykernel
+scipy
+nltk
